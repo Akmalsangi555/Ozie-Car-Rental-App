@@ -1,0 +1,64 @@
+export 'package:ozie_solution_ui/view/get_started_view.dart';
+export 'package:ozie_solution_ui/view/splash/splash_view.dart';
+export 'package:ozie_solution_ui/view/role_selection_view.dart';
+export 'package:ozie_solution_ui/viewmodel/splash_controller/splash_controller.dart';
+export 'package:ozie_solution_ui/view/common/otp_verification_screen.dart';
+export 'package:ozie_solution_ui/view/guest_auth/guest_login/guest_login_view.dart';
+export 'package:ozie_solution_ui/view/guest_auth/guest_signup/guest_signup_view.dart';
+export 'package:ozie_solution_ui/view/guest_auth/guest_profile/guest_profile_screen.dart';
+
+export 'package:ozie_solution_ui/view/owner_auth/owner_signup/owner_signup_view.dart';
+export 'package:ozie_solution_ui/view/owner_auth/owner_login/owner_login_view.dart';
+export 'package:ozie_solution_ui/view/owner_auth/owner_profile/owner_profile_screen.dart';
+
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/add_card/add_card_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/add_card/add_card_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/booking_confirmation/booking_confirmation_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/booking_confirmation/booking_confirmation_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/car_detail/car_detail_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/car_detail/car_detail_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/chat_detail/chat_detail_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/chat_detail/chat_detail_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/check_in/check_in_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/check_in/check_in_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/check_out/check_out_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/check_out/check_out_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/e_receipt/e_receipt_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/e_receipt/e_receipt_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/edit_profile/edit_profile_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/edit_profile/edit_profile_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/notifications/notifications_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/notifications/notifications_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/payment_methods/payment_methods_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/payment_methods/payment_methods_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/payment_success/payment_success_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/payment_success/payment_success_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/review_summary/review_summary_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/review_summary/review_summary_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/reviews/reviews_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/reviews/reviews_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/search_result/search_result_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/search_result/search_result_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/trip_management/trip_management_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/trip_management/trip_management_view.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/trip_preference/trip_preference_binding.dart';
+export 'package:ozie_solution_ui/view/guest/app/guest_modules/trip_preference/trip_preference_view.dart';
+
+export 'package:ozie_solution_ui/view/guest/guest_navigation_bar/guest_binding.dart';
+export 'package:ozie_solution_ui/view/guest/guest_navigation_bar/guest_navigation_bar_view.dart';
+
+// Owner App
+export 'package:ozie_solution_ui/view/owner/owner_navigation_bar/owner_navigation_binding.dart';
+export 'package:ozie_solution_ui/view/owner/owner_navigation_bar/owner_navigation_bar_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/owner_home/owner_home_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/owner_home/owner_home_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/add_edit_vehicle/add_edit_vehicle_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/add_edit_vehicle/add_edit_vehicle_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/booking_requests/booking_requests_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/booking_requests/booking_requests_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/active_trips/active_trips_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/active_trips/active_trips_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/earnings/earnings_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/earnings/earnings_view.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/ratings_reviews/ratings_reviews_binding.dart';
+export 'package:ozie_solution_ui/view/owner/app/owner_modules/ratings_reviews/ratings_reviews_view.dart';
