@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/theme/app_text_styles.dart';
-import '../../data/models/car_model.dart';
-import 'star_rating.dart';
+import 'package:ozie_solution_ui/data/models/car_model.dart';
 
 class CarCard extends StatelessWidget {
   final CarModel car;

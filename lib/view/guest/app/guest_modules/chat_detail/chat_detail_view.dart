@@ -111,7 +111,7 @@ class ChatDetailView extends GetView<ChatDetailController> {
                             decoration: BoxDecoration(
                               color: m.isMe
                                   ? const Color(0xFFFFE8E0)
-                                  : Colors.white.withOpacity(0.9),
+                                  : Colors.white.withValues(alpha: 0.9),
                               borderRadius: BorderRadius.only(
                                 topLeft: const Radius.circular(16),
                                 topRight: const Radius.circular(16),
@@ -167,7 +167,7 @@ class ChatDetailView extends GetView<ChatDetailController> {
                   borderRadius: BorderRadius.circular(30),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.black.withOpacity(0.05),
+                      color: Colors.black.withValues(alpha: 0.05),
                       blurRadius: 10,
                       offset: const Offset(0, 4),
                     ),

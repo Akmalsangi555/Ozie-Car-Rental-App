@@ -1,12 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:ozie_solution_ui/app/color/app_colors.dart';
-import 'package:ozie_solution_ui/app/theme/app_text_styles.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 import 'booking_requests_controller.dart';
-
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
 
 class BookingRequestsView extends GetView<BookingRequestsController> {
   const BookingRequestsView({super.key});
@@ -92,7 +88,7 @@ class BookingRequestsView extends GetView<BookingRequestsController> {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.06),
+            color: Colors.black.withValues(alpha: 0.06),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
@@ -173,7 +169,9 @@ class BookingRequestsView extends GetView<BookingRequestsController> {
             text: 'Chat with Guest',
             backgroundColor: Colors.grey.shade800,
             textColor: Colors.white,
-            onTap: () {},
+            onTap: () {
+              controller.messageGuest('Ayesha K.');
+            },
           ),
         ],
       ),
@@ -275,7 +273,7 @@ class BookingRequestsView extends GetView<BookingRequestsController> {
 //                           margin: const EdgeInsets.symmetric(horizontal: 4),
 //                           padding: const EdgeInsets.symmetric(vertical: 10),
 //                           decoration: BoxDecoration(
-//                             color: isActive ? AppColors.primary : Colors.white.withOpacity(0.5),
+//                             color: isActive ? AppColors.primary : Colors.white.withValues(alpha: 0.5),
 //                             borderRadius: BorderRadius.circular(20),
 //                             border: Border.all(color: isActive ? AppColors.primary : AppColors.divider),
 //                           ),
@@ -316,7 +314,7 @@ class BookingRequestsView extends GetView<BookingRequestsController> {
 //       decoration: BoxDecoration(
 //         color: Colors.white,
 //         borderRadius: BorderRadius.circular(16),
-//         boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.05), blurRadius: 10, offset: const Offset(0, 4))],
+//         boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.05), blurRadius: 10, offset: const Offset(0, 4))],
 //       ),
 //       child: Column(
 //         children: [

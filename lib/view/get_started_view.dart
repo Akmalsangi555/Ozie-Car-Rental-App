@@ -14,7 +14,7 @@ class GetStartedView extends StatelessWidget {
   Widget build(BuildContext context) {
     final size = MediaQuery.of(context).size;
     final height = size.height;
-    final width = size.width;
+    // final width = size.width;
 
     return Scaffold(
       body: Container(

@@ -72,7 +72,7 @@ class ReviewsView extends GetView<ReviewsController> {
                     return Container(
                       padding: const EdgeInsets.all(16),
                       decoration: BoxDecoration(
-                        color: Colors.white.withOpacity(0.9),
+                        color: Colors.white.withValues(alpha: 0.9),
                         borderRadius: BorderRadius.circular(14),
                         border: Border.all(
                           color: AppColors.primaryColor.withValues(alpha: 0.3),

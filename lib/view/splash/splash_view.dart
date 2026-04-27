@@ -11,7 +11,7 @@ class SplashView extends GetView<SplashController> {
   @override
   Widget build(BuildContext context) {
     // Ensure controller is initialized if lazy-loaded, though we use Get.put
-    final controller = Get.find<SplashController>();
+    // final controller = Get.find<SplashController>();
 
     return Scaffold(
       body: Center(

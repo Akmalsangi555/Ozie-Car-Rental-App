@@ -46,6 +46,7 @@ abstract class Routes {
   static const ownerHome = '/owner_home';
   static const addEditVehicle = '/add_edit_vehicle';
   static const bookingRequests = '/booking_requests';
+  static const checkInCheckOutPage = '/check_in_check_out_view';
   static const activeTrips = '/active_trips';
   static const earnings = '/earnings';
   static const ratingsReviews = '/ratings_reviews';

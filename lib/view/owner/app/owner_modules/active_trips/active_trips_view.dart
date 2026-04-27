@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:ozie_solution_ui/app/routes/app_routes.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 import 'active_trips_controller.dart';
 
@@ -118,7 +119,9 @@ class ActiveTripsView extends GetView<ActiveTripsController> {
                         color: Colors.white,
                         textColor: Colors.black87,
                         borderColor: Colors.grey.shade300,
-                        onTap: () {},
+                        onTap: () {
+                            controller.messageGuest('Ayesha K.');
+                        },
                       ),
                       const SizedBox(height: 12),
 
@@ -126,7 +129,9 @@ class ActiveTripsView extends GetView<ActiveTripsController> {
                         text: 'View Check-In Photos',
                         color: Colors.grey.shade100,
                         textColor: Colors.black87,
-                        onTap: () {},
+                        onTap: () {
+                          Get.toNamed(Routes.checkInCheckOutPage);
+                        },
                       ),
                       const SizedBox(height: 12),
 
@@ -203,9 +208,8 @@ class ActiveTripsView extends GetView<ActiveTripsController> {
           elevation: 0,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(30),
-            side: borderColor != null
-                ? BorderSide(color: borderColor, width: 1.5)
-                : BorderSide.none,
+            side: borderColor != null ?
+            BorderSide(color: borderColor, width: 1.5) : BorderSide.none,
           ),
         ),
         child: Text(

@@ -108,7 +108,7 @@ class NotificationsView extends GetView<NotificationsController> {
             child: Switch(
               value: value.value,
               onChanged: (v) => value.value = v,
-              activeColor: AppColors.primary,
+              activeThumbColor: AppColors.primary,
               materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
             ),
           ),

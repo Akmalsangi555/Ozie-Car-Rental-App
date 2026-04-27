@@ -4,7 +4,6 @@ import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 import 'package:ozie_solution_ui/app/widgets/round_button.dart';
 import 'payment_methods_controller.dart';
-import '../../../../../app/widgets/primary_button.dart';
 
 class PaymentMethodsView extends GetView<PaymentMethodsController> {
   const PaymentMethodsView({super.key});
@@ -84,7 +83,7 @@ class PaymentMethodsView extends GetView<PaymentMethodsController> {
                           border: Border.all(color: Colors.grey.shade100),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.02),
+                              color: Colors.black.withValues(alpha: 0.02),
                               blurRadius: 10,
                               offset: const Offset(0, 4),
                             ),
@@ -133,7 +132,7 @@ class PaymentMethodsView extends GetView<PaymentMethodsController> {
           border: Border.all(color: isSelected ? AppColors.primaryColor : Colors.grey.shade100),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(isSelected ? 0.05 : 0.02),
+              color: Colors.black.withValues(alpha: isSelected ? 0.05 : 0.02),
               blurRadius: 10,
               offset: const Offset(0, 4),
             ),

@@ -13,7 +13,11 @@ class OwnerHomeController extends GetxController {
   }
 
   void goToEarnings() {
-    // Navigate to earnings screen
+    Get.toNamed(Routes.earnings);
+  }
+
+  void goToReviews() {
+    Get.toNamed(Routes.ratingsReviews);
   }
 
   void goToMessages() {

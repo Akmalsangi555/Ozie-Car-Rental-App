@@ -19,7 +19,7 @@ class PopularCarsWidget extends StatelessWidget {
       physics: const NeverScrollableScrollPhysics(),
       padding: const EdgeInsets.symmetric(horizontal: 20),
       itemCount: cars.length,
-      separatorBuilder: (_, _) => const SizedBox(height: 14),
+      separatorBuilder: (_, __) => const SizedBox(height: 14),
       itemBuilder: (_, i) => CarCard(
         car: cars[i],
         onViewDetails: () => onViewDetails(cars[i]),

@@ -3,7 +3,6 @@ import 'package:get/get.dart';
 import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 import 'package:ozie_solution_ui/app/widgets/app_input.dart';
-import 'package:ozie_solution_ui/app/widgets/primary_button.dart';
 import 'package:ozie_solution_ui/app/widgets/round_button.dart';
 import 'add_card_controller.dart';
 
@@ -75,7 +74,7 @@ class AddCardView extends GetView<AddCardController> {
                         borderRadius: BorderRadius.circular(24),
                         boxShadow: [
                           BoxShadow(
-                            color: Colors.orange.withOpacity(0.3),
+                            color: Colors.orange.withValues(alpha: 0.3),
                             blurRadius: 20,
                             offset: const Offset(0, 10),
                           ),

@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/theme/app_text_styles.dart';
-import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 
 class BrandsWidget extends StatelessWidget {
   final List<String> brands;

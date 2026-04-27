@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+
 import 'package:get/get.dart';
+import 'car_detail_controller.dart';
+import 'package:flutter/material.dart';
 import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
-import 'car_detail_controller.dart';
-import '../../../../../app/widgets/star_rating.dart';
-import '../../../../../app/widgets/primary_button.dart';
+
 
 class CarDetailView extends GetView<CarDetailController> {
   const CarDetailView({super.key});
@@ -116,7 +116,7 @@ class CarDetailView extends GetView<CarDetailController> {
                           borderRadius: BorderRadius.circular(24),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.05),
+                              color: Colors.black.withValues(alpha: 0.05),
                               blurRadius: 10,
                               offset: const Offset(0, 4),
                             ),
@@ -466,7 +466,7 @@ class CarDetailView extends GetView<CarDetailController> {
             ),
             Text(
               value,
-              style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
+              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 18),
             ),
             Text(sub, style: const TextStyle(color: Colors.grey, fontSize: 11)),
           ],

@@ -26,10 +26,10 @@
 //         child: Stack(
 //           children: [
 //             // Geometric background shapes
-//             Positioned(top: -40, right: -60, child: _Triangle(size: 200, color: Colors.white.withOpacity(0.15))),
-//             Positioned(bottom: 60, left: -80, child: _Triangle(size: 250, color: Colors.white.withOpacity(0.12))),
-//             Positioned(top: 120, left: -30, child: _Triangle(size: 120, color: Colors.white.withOpacity(0.1))),
-//             Positioned(bottom: -20, right: 40, child: _Triangle(size: 160, color: Colors.white.withOpacity(0.1))),
+//             Positioned(top: -40, right: -60, child: _Triangle(size: 200, color: Colors.white.withValues(alpha: 0.15))),
+//             Positioned(bottom: 60, left: -80, child: _Triangle(size: 250, color: Colors.white.withValues(alpha: 0.12))),
+//             Positioned(top: 120, left: -30, child: _Triangle(size: 120, color: Colors.white.withValues(alpha: 0.1))),
+//             Positioned(bottom: -20, right: 40, child: _Triangle(size: 160, color: Colors.white.withValues(alpha: 0.1))),
 //             // Logo
 //             Center(
 //               child: Column(

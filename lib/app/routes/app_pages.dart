@@ -1,3 +1,6 @@
+import 'package:ozie_solution_ui/view/owner/app/owner_modules/checkIn_checkOut/checkIn_checkOut_binding.dart';
+import 'package:ozie_solution_ui/view/owner/app/owner_modules/checkIn_checkOut/checkIn_checkOut_view.dart';
+
 import 'app_routes.dart';
 import 'routes_views.dart';
 import 'package:get/get.dart';
@@ -109,6 +112,18 @@ class AppPages {
         name: Routes.earnings,
         page: () => const EarningsView(),
         binding: EarningsBinding(),
+      ),
+
+      GetPage(
+        name: Routes.checkInCheckOutPage,
+        page: () => const CheckinCheckoutView(),
+        binding: CheckinCheckoutBinding(),
+      ),
+
+      GetPage(
+        name: Routes.ratingsReviews,
+        page: () => const RatingsReviewsView(),
+        binding: RatingsReviewsBinding(),
       ),
 
       GetPage(

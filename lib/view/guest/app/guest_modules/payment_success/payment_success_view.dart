@@ -4,7 +4,6 @@ import 'package:ozie_solution_ui/app/color/app_colors.dart';
 import 'package:ozie_solution_ui/app/utils/constant_images.dart';
 import 'package:ozie_solution_ui/app/widgets/round_button.dart';
 import 'payment_success_controller.dart';
-import '../../../../../app/widgets/primary_button.dart';
 
 class PaymentSuccessView extends GetView<PaymentSuccessController> {
   const PaymentSuccessView({super.key});
